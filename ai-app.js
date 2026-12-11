@@ -16,7 +16,7 @@
       var rows = a.split('\n').map(function (l) { return l.replace(/^\s*[-*•\d.)]+\s*/, '').trim(); }).filter(function (l) { return l.indexOf('||') > 0; });
       if (!rows.length) return W().md(a);
       return rows.map(function (l) {
-        var p = l.split('||'), en = p[0].trim(), zh = (p[1] || '').trim(), e = W().esc(en);
+        var p = l.split('||'), en = p[0].trim().replace(/^["“]+|["”]+$/g, ''), zh = (p[1] || '').trim(), e = W().esc(en);
         return '<div style="margin:4px 0"><button data-lr-say="' + e + '" style="border:0;background:none;cursor:pointer">🔊</button> <b>' + e + '</b>' +
           ' <button data-lr-add="' + e + '" title="加进 My Words" style="border:1px solid #ccc;background:none;border-radius:6px;cursor:pointer;padding:0 6px">＋</button><br><span style="color:#888;font-size:13px">' + W().esc(zh) + '</span></div>';
       }).join('') + '<div style="color:#999;font-size:12px;margin-top:6px">先点 🔊 只听不看，再看文字核对。</div>';

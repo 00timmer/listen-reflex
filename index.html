@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Listen Reflex</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Listen Reflex</h1>
+    <span class="tag">listen on YouTube · train with a plan</span>
+  </header>
+
+  <main>
+    <section id="s-today" class="screen active"></section>
+    <section id="s-find" class="screen"></section>
+    <section id="s-videos" class="screen"></section>
+    <section id="s-guide" class="screen"></section>
+    <section id="s-words" class="screen"></section>
+  </main>
+
+  <nav>
+    <button data-nav="today" class="active"><span class="ico">🎯</span>Today</button>
+    <button data-nav="find"><span class="ico">🔎</span>Find</button>
+    <button data-nav="videos"><span class="ico">🎬</span>Videos</button>
+    <button data-nav="guide"><span class="ico">📖</span>Guide</button>
+    <button data-nav="words"><span class="ico">🔁</span>Words<span id="badge-words" class="chip" style="display:none;background:var(--warn);color:#000;margin-left:2px"></span></button>
+  </nav>
+
+  <script src="app.js"></script>
+  <script src="ai-app.js"></script>
+  <script src="ai.js"></script>
+</body>
+</html>
